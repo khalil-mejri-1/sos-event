@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import sosLogo from '../assets/sos-logo.png'
 
 export default function Footer({ t }) {
   const [email, setEmail] = useState('')
@@ -15,18 +16,12 @@ export default function Footer({ t }) {
       <div className="max-w-7xl mx-auto px-lg md:px-2xl grid grid-cols-1 md:grid-cols-12 gap-xl">
         <div className="md:col-span-4 flex flex-col gap-md">
           <div className="flex items-center gap-sm">
-            <span
-              className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-sos-cyan-tint text-sos-cyan-text"
-              aria-hidden="true"
-            >
-              <span
-                className="material-symbols-outlined text-[20px]"
-                style={{ fontVariationSettings: "'FILL' 1" }}
-              >
-                diversity_3
-              </span>
-            </span>
-            <span className="font-headline text-headline-sm text-deep-charcoal">
+            <img
+              src={sosLogo}
+              alt="SOS Villages d'Enfants logo"
+              className="w-10 h-10 object-contain rounded-xl shrink-0"
+            />
+            <span className="font-headline text-headline-sm text-[#005BB5]">
               {t.brandName}
             </span>
           </div>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import sosLogo from '../assets/sos-logo.png'
 
 const SECTION_IDS = ['home', 'events', 'about', 'impact', 'contact']
 
@@ -75,19 +76,13 @@ export default function Navbar({ t, lang, onToggleLang }) {
           onClick={() => setActiveHref('#home')}
           className="flex items-center gap-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D] rounded-md p-xs"
         >
-          <span
-            className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#F2F8FC] border border-[#DCEBF4] text-[#004A6E]"
-            aria-hidden="true"
-          >
-            <span
-              className="material-symbols-outlined text-[22px]"
-              style={{ fontVariationSettings: "'FILL' 1" }}
-            >
-              diversity_3
-            </span>
-          </span>
+          <img
+            src={sosLogo}
+            alt="SOS Villages d'Enfants logo"
+            className="w-11 h-11 object-contain rounded-xl shrink-0"
+          />
           <div className="flex flex-col">
-            <span className="font-headline text-label-lg text-[#00283D] leading-tight">
+            <span className="font-headline text-label-lg text-[#005BB5] leading-tight">
               {t.brandName}
             </span>
             <span className="font-label text-label-sm text-muted-gray leading-tight">

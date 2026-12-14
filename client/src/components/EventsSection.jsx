@@ -43,15 +43,15 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
 
   return (
     <section id="events" className="px-sm sm:px-lg md:px-2xl">
-      <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0077A8] via-[#009BD6] to-[#29BDF2] py-2xl md:py-section shadow-[0_24px_60px_rgba(0,119,168,0.18)]">
+      <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0076D6] via-[#0099FF] to-[#33B5FF] py-2xl md:py-section shadow-[0_24px_60px_rgba(0,118,214,0.20)]">
         {/* Decorative ambient glows for depth */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#8AE3FF]/35 blur-3xl"
+          className="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#80D4FF]/40 blur-3xl"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-32 -left-32 w-[28rem] h-[28rem] rounded-full bg-[#005B82]/30 blur-3xl"
+          className="pointer-events-none absolute -bottom-32 -left-32 w-[28rem] h-[28rem] rounded-full bg-[#005BB5]/30 blur-3xl"
         />
 
         <div className="relative z-10 max-w-7xl mx-auto px-lg md:px-2xl flex flex-col gap-2xl">
@@ -73,7 +73,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
             <div
               role="tablist"
               aria-label="Filtrer les événements"
-              className="inline-flex items-center flex-nowrap gap-1 p-1.5 rounded-full bg-[#00577A]/35 backdrop-blur-xl border border-white/25"
+              className="inline-flex items-center flex-nowrap gap-1 p-1.5 rounded-full bg-[#0059B2]/35 backdrop-blur-xl border border-white/25"
             >
               {filters.map((filter) => {
                 const active = currentFilter === filter.key
@@ -86,7 +86,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                     onClick={() => setCurrentFilter(filter.key)}
                     className={`inline-flex items-center gap-xs whitespace-nowrap px-lg py-2.5 rounded-full font-label text-label-md tracking-[0.01em] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
                       active
-                        ? 'btn-shine-dark bg-pure-white text-[#005B82]'
+                        ? 'btn-shine-dark bg-pure-white text-[#0066CC]'
                         : 'btn-shine text-white/85 hover:text-pure-white hover:bg-white/15'
                     }`}
                   >
@@ -143,7 +143,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                 </span>
               </div>
 
-              <h3 className="font-headline text-headline-md md:text-[28px] md:leading-[36px] text-[#004A6E] text-balance">
+              <h3 className="font-headline text-headline-md md:text-[28px] md:leading-[36px] text-[#005BB5] text-balance">
                 {t.featuredTitle}
               </h3>
 
@@ -161,7 +161,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                 ].map((unit, idx) => (
                   <div
                     key={unit.label}
-                    className="relative overflow-hidden rounded-lg bg-gradient-to-b from-[#0077A8] to-[#005B82] p-md text-center border border-[#009BD6]/50"
+                    className="relative overflow-hidden rounded-lg bg-gradient-to-b from-[#0099FF] to-[#0076D6] p-md text-center border border-[#33ADFF]/50"
                   >
                     <div
                       aria-hidden="true"
@@ -223,7 +223,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                       alt={copy.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-lift ease-card-lift"
                     />
-                    <span className="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-[#006B96]/85 backdrop-blur-md text-pure-white border border-white/20 font-label text-label-sm">
+                    <span className="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-[#0077D6]/85 backdrop-blur-md text-pure-white border border-white/20 font-label text-label-sm">
                       {copy.badge}
                     </span>
                   </div>
