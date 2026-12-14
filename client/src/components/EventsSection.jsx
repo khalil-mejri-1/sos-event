@@ -43,28 +43,28 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
 
   return (
     <section id="events" className="px-sm sm:px-lg md:px-2xl">
-      <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#003B57] via-[#00658D] to-[#0088B8] py-2xl md:py-section shadow-[0_24px_60px_rgba(0,45,70,0.16)]">
+      <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0077A8] via-[#009BD6] to-[#29BDF2] py-2xl md:py-section shadow-[0_24px_60px_rgba(0,119,168,0.18)]">
         {/* Decorative ambient glows for depth */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#00aeef]/25 blur-3xl"
+          className="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#8AE3FF]/35 blur-3xl"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-32 -left-32 w-[28rem] h-[28rem] rounded-full bg-[#002538]/40 blur-3xl"
+          className="pointer-events-none absolute -bottom-32 -left-32 w-[28rem] h-[28rem] rounded-full bg-[#005B82]/30 blur-3xl"
         />
 
         <div className="relative z-10 max-w-7xl mx-auto px-lg md:px-2xl flex flex-col gap-2xl">
         {/* Section Header + Filter Pills */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-lg">
           <div className="flex flex-col gap-sm max-w-2xl">
-            <span className="inline-flex items-center self-start px-md py-xs rounded-full bg-white/10 border border-white/20 backdrop-blur-sm font-label text-label-sm text-[#BAE8FF]">
+            <span className="inline-flex items-center self-start px-md py-xs rounded-full bg-white/15 border border-white/25 backdrop-blur-sm font-label text-label-sm text-pure-white">
               {t.eventsEyebrow}
             </span>
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance">
               {t.eventsHeading}
             </h2>
-            <p className="font-body text-body-md text-white/80 text-pretty">
+            <p className="font-body text-body-md text-white/90 text-pretty">
               {t.eventsSubheading}
             </p>
           </div>
@@ -73,7 +73,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
             <div
               role="tablist"
               aria-label="Filtrer les événements"
-              className="inline-flex items-center flex-nowrap gap-1 p-1.5 rounded-full bg-[#002336]/55 backdrop-blur-xl border border-white/15"
+              className="inline-flex items-center flex-nowrap gap-1 p-1.5 rounded-full bg-[#00577A]/35 backdrop-blur-xl border border-white/25"
             >
               {filters.map((filter) => {
                 const active = currentFilter === filter.key
@@ -86,8 +86,8 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                     onClick={() => setCurrentFilter(filter.key)}
                     className={`inline-flex items-center gap-xs whitespace-nowrap px-lg py-2.5 rounded-full font-label text-label-md tracking-[0.01em] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
                       active
-                        ? 'btn-shine-dark bg-pure-white text-[#003B57]'
-                        : 'btn-shine text-white/75 hover:text-pure-white hover:bg-white/10'
+                        ? 'btn-shine-dark bg-pure-white text-[#005B82]'
+                        : 'btn-shine text-white/85 hover:text-pure-white hover:bg-white/15'
                     }`}
                   >
                     {active && (
@@ -143,7 +143,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                 </span>
               </div>
 
-              <h3 className="font-headline text-headline-md md:text-[28px] md:leading-[36px] text-[#00283D] text-balance">
+              <h3 className="font-headline text-headline-md md:text-[28px] md:leading-[36px] text-[#004A6E] text-balance">
                 {t.featuredTitle}
               </h3>
 
@@ -161,20 +161,20 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                 ].map((unit, idx) => (
                   <div
                     key={unit.label}
-                    className="relative overflow-hidden rounded-lg bg-gradient-to-b from-[#00354F] to-[#002133] p-md text-center border border-[#005073]/70"
+                    className="relative overflow-hidden rounded-lg bg-gradient-to-b from-[#0077A8] to-[#005B82] p-md text-center border border-[#009BD6]/50"
                   >
                     <div
                       aria-hidden="true"
-                      className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"
+                      className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"
                     />
                     <span
                       className={`block font-headline text-[24px] sm:text-[28px] leading-tight font-bold tabular-nums ${
-                        idx === 3 ? 'text-[#FF8A6E]' : 'text-pure-white'
+                        idx === 3 ? 'text-[#FFB5A3]' : 'text-pure-white'
                       }`}
                     >
                       {unit.value}
                     </span>
-                    <span className="mt-1 block font-label text-[11px] uppercase tracking-[0.1em] text-[#9AD9F5]">
+                    <span className="mt-1 block font-label text-[11px] uppercase tracking-[0.1em] text-[#BAE8FF]">
                       {unit.label}
                     </span>
                   </div>
@@ -223,7 +223,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                       alt={copy.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-lift ease-card-lift"
                     />
-                    <span className="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-[#003B57]/85 backdrop-blur-md text-pure-white border border-white/15 font-label text-label-sm">
+                    <span className="absolute top-md left-md inline-flex items-center px-md py-xs rounded-full bg-[#006B96]/85 backdrop-blur-md text-pure-white border border-white/20 font-label text-label-sm">
                       {copy.badge}
                     </span>
                   </div>

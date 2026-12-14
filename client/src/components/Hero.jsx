@@ -22,7 +22,7 @@ export default function Hero({ t }) {
       <div className="relative z-10 max-w-7xl mx-auto px-lg md:px-2xl grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center">
         {/* Left Editorial Column */}
         <div className="lg:col-span-6 flex flex-col gap-lg">
-          <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-[#00283D] text-balance">
+          <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-[#004A6E] text-balance">
             {t.heroTitle}
           </h1>
 
@@ -33,7 +33,7 @@ export default function Hero({ t }) {
           <div className="flex flex-wrap items-center gap-md pt-xs">
             <a
               href="#events"
-              className="group relative overflow-hidden inline-flex items-center gap-md pl-lg pr-2 py-2 rounded-full bg-gradient-to-r from-[#003B57] to-[#00658D] hover:from-[#002C42] hover:to-[#005173] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
+              className="group relative overflow-hidden inline-flex items-center gap-md pl-lg pr-2 py-2 rounded-full bg-gradient-to-r from-[#0077A8] to-[#00A3DE] hover:from-[#00638C] hover:to-[#008EC2] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A3DE]"
             >
               <span
                 aria-hidden="true"
@@ -49,7 +49,7 @@ export default function Hero({ t }) {
 
             <a
               href="#about"
-              className="group relative overflow-hidden inline-flex items-center justify-center gap-sm px-xl py-3.5 rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#00658D] hover:bg-[#F2F8FC] text-[#003B57] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
+              className="group relative overflow-hidden inline-flex items-center justify-center gap-sm px-xl py-3.5 rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#009BD6] hover:bg-[#F2F8FC] text-[#005B82] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#009BD6]"
             >
               <span
                 aria-hidden="true"
@@ -62,7 +62,7 @@ export default function Hero({ t }) {
           {/* Minimalist SOS Events Trust Strip */}
           <div className="grid grid-cols-3 gap-md pt-md mt-xs border-t border-[#E8F0F5] max-w-lg">
             <div className="flex flex-col">
-              <span className="font-headline text-headline-sm text-[#003B57] tabular-nums">
+              <span className="font-headline text-headline-sm text-[#00658D] tabular-nums">
                 48
               </span>
               <span className="font-body text-body-sm text-muted-gray line-clamp-1">
@@ -70,7 +70,7 @@ export default function Hero({ t }) {
               </span>
             </div>
             <div className="flex flex-col border-s border-[#E8F0F5] ps-md">
-              <span className="font-headline text-headline-sm text-[#003B57] tabular-nums">
+              <span className="font-headline text-headline-sm text-[#00658D] tabular-nums">
                 2 400+
               </span>
               <span className="font-body text-body-sm text-muted-gray line-clamp-1">
@@ -93,10 +93,10 @@ export default function Hero({ t }) {
           {/* Offset decorative backdrop */}
           <div
             aria-hidden="true"
-            className="hidden sm:block absolute -bottom-4 -right-4 w-full h-full rounded-[28px] bg-gradient-to-br from-[#003B57] via-[#00658D] to-[#0088B8] opacity-15"
+            className="hidden sm:block absolute -bottom-4 -right-4 w-full h-full rounded-[28px] bg-gradient-to-br from-[#0077A8] via-[#009BD6] to-[#29BDF2] opacity-20"
           />
 
-          <div className="relative rounded-[24px] overflow-hidden border border-[#DCEBF4] shadow-[0_24px_60px_rgba(0,45,70,0.12)] bg-gradient-to-br from-[#003B57] via-[#00658D] to-[#0088B8]">
+          <div className="relative rounded-[24px] overflow-hidden border border-[#DCEBF4] shadow-[0_24px_60px_rgba(0,119,168,0.14)] bg-gradient-to-br from-[#0077A8] via-[#009BD6] to-[#29BDF2]">
             {!imgError ? (
               <img
                 src={heroImage}
