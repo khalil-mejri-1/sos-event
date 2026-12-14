@@ -30,18 +30,14 @@ export default function Hero({ t }) {
             {t.heroSubtitle}
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-md pt-xs max-w-xl">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-sm pt-xs max-w-md">
             <a
               href="#events"
-              className="group relative overflow-hidden inline-flex items-center justify-center gap-sm w-full h-[54px] px-lg rounded-full bg-gradient-to-r from-[#0077D6] to-[#0099FF] hover:from-[#0062B3] hover:to-[#0084E0] text-pure-white whitespace-nowrap transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
+              className="btn-shine group inline-flex items-center justify-center gap-sm w-full h-[44px] px-md rounded-full bg-gradient-to-r from-[#0077D6] to-[#0099FF] hover:from-[#0062B3] hover:to-[#0084E0] text-pure-white whitespace-nowrap transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
             >
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent -skew-x-12 -translate-x-full group-hover:translate-x-[380%] transition-transform duration-700 ease-out"
-              />
-              <span className="relative z-10 font-label text-label-lg">{t.heroPrimaryBtn}</span>
-              <span className="relative z-10 inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#FF6B4A] text-pure-white shrink-0 transition-transform duration-state-change group-hover:translate-y-0.5">
-                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+              <span className="relative z-10 font-label text-label-md">{t.heroPrimaryBtn}</span>
+              <span className="relative z-10 inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#FF6B4A] text-pure-white shrink-0 transition-transform duration-state-change group-hover:translate-y-0.5">
+                <span className="material-symbols-outlined text-[15px]" aria-hidden="true">
                   arrow_downward
                 </span>
               </span>
@@ -49,13 +45,9 @@ export default function Hero({ t }) {
 
             <a
               href="#about"
-              className="group relative overflow-hidden inline-flex items-center justify-center gap-sm w-full h-[54px] px-lg rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#0099FF] hover:bg-[#F0F8FF] text-[#0066CC] whitespace-nowrap transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
+              className="btn-shine-dark inline-flex items-center justify-center gap-sm w-full h-[44px] px-md rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#0099FF] hover:bg-[#F0F8FF] text-[#0066CC] whitespace-nowrap transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
             >
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 bg-gradient-to-r from-transparent via-[#00aeef]/25 to-transparent -skew-x-12 -translate-x-full group-hover:translate-x-[380%] transition-transform duration-700 ease-out"
-              />
-              <span className="relative z-10 font-label text-label-lg">{t.heroSecondaryBtn}</span>
+              <span className="relative z-10 font-label text-label-md">{t.heroSecondaryBtn}</span>
             </a>
           </div>
 

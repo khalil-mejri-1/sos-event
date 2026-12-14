@@ -32,6 +32,18 @@ dialog::backdrop {
   background-size: 24px 24px;
 }
 
+@keyframes shine-sweep {
+  0% {
+    transform: skewX(-12deg) translateX(0);
+  }
+  50% {
+    transform: skewX(-12deg) translateX(380%);
+  }
+  100% {
+    transform: skewX(-12deg) translateX(0);
+  }
+}
+
 .btn-shine,
 .btn-shine-dark {
   position: relative;
@@ -46,9 +58,9 @@ dialog::backdrop {
   bottom: 0;
   left: -60%;
   width: 50%;
-  transform: skewX(-12deg) translateX(0);
   pointer-events: none;
-  transition: transform 700ms ease-out;
+  animation: shine-sweep 3.2s ease-in-out infinite;
+  transition: opacity 200ms ease-out;
 }
 
 .btn-shine::after {
@@ -56,10 +68,11 @@ dialog::backdrop {
 }
 
 .btn-shine-dark::after {
-  background: linear-gradient(90deg, transparent, rgba(0, 174, 239, 0.25), transparent);
+  background: linear-gradient(90deg, transparent, rgba(0, 153, 255, 0.25), transparent);
 }
 
 .btn-shine:hover::after,
 .btn-shine-dark:hover::after {
-  transform: skewX(-12deg) translateX(380%);
+  animation: none;
+  opacity: 0;
 }
