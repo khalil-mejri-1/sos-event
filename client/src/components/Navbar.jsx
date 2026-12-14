@@ -69,23 +69,23 @@ export default function Navbar({ t, lang, onToggleLang }) {
   }
 
   return (
-    <header className="sticky top-0 z-40 bg-pure-white/95 backdrop-blur-md border-b border-x border-[#E2EEF5] rounded-b-[28px] shadow-[0_10px_30px_rgba(0,45,70,0.06)] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-lg md:px-2xl h-20 flex items-center justify-between gap-md">
+    <header className="sticky top-0 z-40 bg-pure-white/80 bg-dot-pattern backdrop-blur-md border-b border-x border-[#E2EEF5] rounded-b-[28px] shadow-[0_10px_30px_rgba(0,45,70,0.06)] overflow-hidden">
+      <div className="max-w-7xl mx-auto px-md sm:px-lg md:px-2xl h-20 flex items-center justify-between gap-sm md:gap-md">
         <a
           href="#home"
           onClick={() => setActiveHref('#home')}
-          className="flex items-center gap-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D] rounded-md p-xs"
+          className="flex items-center gap-sm min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D] rounded-md p-xs"
         >
           <img
             src={sosLogo}
             alt="SOS Villages d'Enfants logo"
-            className="w-11 h-11 object-contain rounded-xl shrink-0"
+            className="w-10 h-10 sm:w-11 sm:h-11 object-contain rounded-xl shrink-0"
           />
-          <div className="flex flex-col">
-            <span className="font-headline text-label-lg text-[#005BB5] leading-tight">
+          <div className="flex flex-col min-w-0">
+            <span className="font-headline text-label-md sm:text-label-lg text-[#005BB5] leading-tight truncate">
               {t.brandName}
             </span>
-            <span className="font-label text-label-sm text-muted-gray leading-tight">
+            <span className="font-label text-[11px] sm:text-label-sm text-muted-gray leading-tight truncate">
               {t.brandSub}
             </span>
           </div>

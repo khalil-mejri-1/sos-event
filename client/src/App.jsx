@@ -29,10 +29,15 @@ export function App() {
 
   return (
     <div
-      className={`min-h-screen bg-pure-white bg-dot-pattern text-deep-charcoal antialiased selection:bg-sos-cyan-tint selection:text-deep-charcoal ${
+      className={`relative min-h-screen bg-pure-white bg-dot-pattern text-deep-charcoal antialiased selection:bg-sos-cyan-tint selection:text-deep-charcoal ${
         lang === 'ar' ? 'font-arabic' : 'font-body'
       }`}
     >
+      {/* Shared top ambient glow behind Navbar and Hero */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed top-0 right-0 w-[34rem] h-[34rem] rounded-full bg-[#E4F3FF]/65 blur-3xl -z-0"
+      />
       <Navbar t={t} lang={lang} onToggleLang={handleToggleLang} />
 
       <main>
