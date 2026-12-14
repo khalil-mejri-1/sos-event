@@ -7,7 +7,7 @@ export default function AboutImpact({ t }) {
   ]
 
   return (
-    <section id="about" className="bg-pure-white py-2xl md:py-section">
+    <section id="about" className="bg-transparent py-2xl md:py-section">
       <div
         id="impact"
         className="max-w-7xl mx-auto px-lg md:px-2xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center"

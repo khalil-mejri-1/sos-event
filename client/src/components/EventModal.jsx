@@ -17,10 +17,20 @@ export default function EventModal({ event, lang, t, onClose }) {
     if (!dialog) return
 
     if (event) {
+      const prevBodyOverflow = document.body.style.overflow
+      const prevHtmlOverflow = document.documentElement.style.overflow
+      document.body.style.overflow = 'hidden'
+      document.documentElement.style.overflow = 'hidden'
+
       if (typeof dialog.showModal === 'function') {
         if (!dialog.open) dialog.showModal()
       } else {
         dialog.setAttribute('open', '')
+      }
+
+      return () => {
+        document.body.style.overflow = prevBodyOverflow
+        document.documentElement.style.overflow = prevHtmlOverflow
       }
     } else {
       if (typeof dialog.close === 'function') {
@@ -260,13 +270,13 @@ export default function EventModal({ event, lang, t, onClose }) {
                   <button
                     type="button"
                     onClick={onClose}
-                    className="px-lg py-sm rounded-full bg-pure-white border border-border-subtle text-deep-charcoal font-label text-label-md hover:border-deep-charcoal transition-colors"
+                    className="btn-shine-dark px-lg py-sm rounded-full bg-pure-white border border-border-subtle text-deep-charcoal font-label text-label-md hover:border-deep-charcoal transition-colors"
                   >
                     <span>{t.modalCloseBtn}</span>
                   </button>
                   <button
                     type="submit"
-                    className="px-xl py-sm rounded-full bg-gradient-to-r from-[#FF6B4A] to-[#FF8652] hover:from-[#E85738] hover:to-[#F0713E] text-pure-white shadow-[0_8px_20px_rgba(255,107,74,0.3)] font-label text-label-md transition-all"
+                    className="btn-shine px-xl py-sm rounded-full bg-gradient-to-r from-[#FF6B4A] to-[#FF8652] hover:from-[#E85738] hover:to-[#F0713E] text-pure-white shadow-[0_8px_20px_rgba(255,107,74,0.3)] font-label text-label-md transition-all"
                   >
                     <span>{t.modalSubmitBtn}</span>
                   </button>

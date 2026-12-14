@@ -1,8 +1,58 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+
+const SECTION_IDS = ['home', 'events', 'about', 'impact', 'contact']
 
 export default function Navbar({ t, lang, onToggleLang }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const [activeHref, setActiveHref] = useState('#events')
+  const [activeHref, setActiveHref] = useState(() => {
+    const hash = window.location.hash
+    return SECTION_IDS.some((id) => `#${id}` === hash) ? hash : '#home'
+  })
+
+  useEffect(() => {
+    const updateActiveOnScroll = () => {
+      if (window.scrollY < 80) {
+        setActiveHref('#home')
+        return
+      }
+
+      if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 40
+      ) {
+        setActiveHref('#contact')
+        return
+      }
+
+      const scrollSpyIds = ['home', 'events', 'about', 'contact']
+      let current = '#home'
+      for (const id of scrollSpyIds) {
+        const el = document.getElementById(id)
+        if (el && el.getBoundingClientRect().top <= 140) {
+          current = `#${id}`
+        }
+      }
+      setActiveHref(current)
+    }
+
+    const handleHashChange = () => {
+      const hash = window.location.hash
+      if (SECTION_IDS.some((id) => `#${id}` === hash)) {
+        setActiveHref(hash)
+      }
+    }
+
+    if (!window.location.hash) {
+      updateActiveOnScroll()
+    }
+
+    window.addEventListener('scroll', updateActiveOnScroll, { passive: true })
+    window.addEventListener('hashchange', handleHashChange)
+    return () => {
+      window.removeEventListener('scroll', updateActiveOnScroll)
+      window.removeEventListener('hashchange', handleHashChange)
+    }
+  }, [])
 
   const navItems = [
     { href: '#home', label: t.navHome },
@@ -18,7 +68,7 @@ export default function Navbar({ t, lang, onToggleLang }) {
   }
 
   return (
-    <header className="sticky top-0 z-40 bg-pure-white/90 backdrop-blur-md border-b border-[#E8F0F5]">
+    <header className="sticky top-0 z-40 bg-pure-white/95 backdrop-blur-md border-b border-x border-[#E2EEF5] rounded-b-[28px] shadow-[0_10px_30px_rgba(0,45,70,0.06)] overflow-hidden">
       <div className="max-w-7xl mx-auto px-lg md:px-2xl h-20 flex items-center justify-between gap-md">
         <a
           href="#home"
@@ -81,7 +131,7 @@ export default function Navbar({ t, lang, onToggleLang }) {
           <button
             type="button"
             onClick={onToggleLang}
-            className="inline-flex items-center gap-xs px-md py-2 rounded-full bg-[#F2F7FA] hover:bg-[#E4EFF6] border border-[#E1ECF2] text-[#00283D] font-label text-label-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
+            className="btn-shine-dark inline-flex items-center gap-xs px-md py-2 rounded-full bg-[#F2F7FA] hover:bg-[#E4EFF6] border border-[#E1ECF2] text-[#00283D] font-label text-label-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
             aria-label="Switch language between French and Arabic"
           >
             <span
@@ -96,7 +146,7 @@ export default function Navbar({ t, lang, onToggleLang }) {
           <a
             href="#events"
             onClick={() => setActiveHref('#events')}
-            className="hidden sm:inline-flex items-center justify-center gap-xs px-lg py-2 rounded-full bg-gradient-to-r from-[#E85335] to-[#FF6B4A] hover:from-[#D64427] hover:to-[#F05A3A] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
+            className="btn-shine hidden sm:inline-flex items-center justify-center gap-xs px-lg py-2 rounded-full bg-gradient-to-r from-[#E85335] to-[#FF6B4A] hover:from-[#D64427] hover:to-[#F05A3A] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
           >
             <span className="font-label text-label-md">{t.navCta}</span>
           </a>

@@ -29,7 +29,7 @@ export function App() {
 
   return (
     <div
-      className={`min-h-screen bg-pure-white text-deep-charcoal antialiased selection:bg-sos-cyan-tint selection:text-deep-charcoal ${
+      className={`min-h-screen bg-pure-white bg-dot-pattern text-deep-charcoal antialiased selection:bg-sos-cyan-tint selection:text-deep-charcoal ${
         lang === 'ar' ? 'font-arabic' : 'font-body'
       }`}
     >

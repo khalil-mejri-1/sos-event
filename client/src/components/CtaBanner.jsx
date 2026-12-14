@@ -1,6 +1,6 @@
 export default function CtaBanner({ t, onOpenEvent }) {
   return (
-    <section className="bg-pure-white pb-2xl md:pb-section">
+    <section className="bg-transparent pb-2xl md:pb-section">
       <div className="max-w-7xl mx-auto px-lg md:px-2xl">
         <div className="bg-warm-alabaster rounded-xl border border-border-subtle p-xl md:p-3xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-xl">
           <div className="flex flex-col gap-sm max-w-2xl">
@@ -15,7 +15,7 @@ export default function CtaBanner({ t, onOpenEvent }) {
             <button
               type="button"
               onClick={() => onOpenEvent('gala-2027')}
-              className="inline-flex items-center justify-center gap-sm px-xl py-md rounded-full bg-sos-cyan hover:bg-sos-cyan-hover text-deep-charcoal font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sos-cyan"
+              className="btn-shine inline-flex items-center justify-center gap-sm px-xl py-md rounded-full bg-sos-cyan hover:bg-sos-cyan-hover text-deep-charcoal font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sos-cyan"
             >
               <span className="font-label text-label-lg">{t.ctaPrimaryBtn}</span>
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">

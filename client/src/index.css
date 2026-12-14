@@ -22,5 +22,44 @@
 }
 
 dialog::backdrop {
-  background-color: rgba(35, 35, 35, 0.55);
+  background-color: rgba(0, 35, 55, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(0, 74, 110, 0.11) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+.btn-shine,
+.btn-shine-dark {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after,
+.btn-shine-dark::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 50%;
+  transform: skewX(-12deg) translateX(0);
+  pointer-events: none;
+  transition: transform 700ms ease-out;
+}
+
+.btn-shine::after {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+}
+
+.btn-shine-dark::after {
+  background: linear-gradient(90deg, transparent, rgba(0, 174, 239, 0.25), transparent);
+}
+
+.btn-shine:hover::after,
+.btn-shine-dark:hover::after {
+  transform: skewX(-12deg) translateX(380%);
 }

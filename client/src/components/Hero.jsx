@@ -7,7 +7,7 @@ export default function Hero({ t }) {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-pure-white py-2xl md:py-section"
+      className="relative overflow-hidden bg-transparent py-2xl md:py-section"
     >
       {/* Subtle ambient background accents */}
       <div
@@ -33,10 +33,14 @@ export default function Hero({ t }) {
           <div className="flex flex-wrap items-center gap-md pt-xs">
             <a
               href="#events"
-              className="group inline-flex items-center gap-md pl-lg pr-2 py-2 rounded-full bg-gradient-to-r from-[#003B57] to-[#00658D] hover:from-[#002C42] hover:to-[#005173] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
+              className="group relative overflow-hidden inline-flex items-center gap-md pl-lg pr-2 py-2 rounded-full bg-gradient-to-r from-[#003B57] to-[#00658D] hover:from-[#002C42] hover:to-[#005173] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
             >
-              <span className="font-label text-label-lg">{t.heroPrimaryBtn}</span>
-              <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#FF6B4A] text-pure-white transition-transform duration-state-change group-hover:translate-y-0.5">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent -skew-x-12 -translate-x-full group-hover:translate-x-[380%] transition-transform duration-700 ease-out"
+              />
+              <span className="relative z-10 font-label text-label-lg">{t.heroPrimaryBtn}</span>
+              <span className="relative z-10 inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#FF6B4A] text-pure-white transition-transform duration-state-change group-hover:translate-y-0.5">
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   arrow_downward
                 </span>
@@ -45,9 +49,13 @@ export default function Hero({ t }) {
 
             <a
               href="#about"
-              className="inline-flex items-center justify-center gap-sm px-xl py-3.5 rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#00658D] hover:bg-[#F2F8FC] text-[#003B57] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
+              className="group relative overflow-hidden inline-flex items-center justify-center gap-sm px-xl py-3.5 rounded-full bg-pure-white border border-[#D5E4ED] hover:border-[#00658D] hover:bg-[#F2F8FC] text-[#003B57] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00658D]"
             >
-              <span className="font-label text-label-lg">{t.heroSecondaryBtn}</span>
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 bg-gradient-to-r from-transparent via-[#00aeef]/25 to-transparent -skew-x-12 -translate-x-full group-hover:translate-x-[380%] transition-transform duration-700 ease-out"
+              />
+              <span className="relative z-10 font-label text-label-lg">{t.heroSecondaryBtn}</span>
             </a>
           </div>
 

@@ -42,7 +42,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
   const arrowIcon = lang === 'ar' ? 'arrow_back' : 'arrow_forward'
 
   return (
-    <section id="events" className="bg-pure-white px-sm sm:px-lg md:px-2xl">
+    <section id="events" className="px-sm sm:px-lg md:px-2xl">
       <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#003B57] via-[#00658D] to-[#0088B8] py-2xl md:py-section shadow-[0_24px_60px_rgba(0,45,70,0.16)]">
         {/* Decorative ambient glows for depth */}
         <div
@@ -86,8 +86,8 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                     onClick={() => setCurrentFilter(filter.key)}
                     className={`inline-flex items-center gap-xs whitespace-nowrap px-lg py-2.5 rounded-full font-label text-label-md tracking-[0.01em] transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ${
                       active
-                        ? 'bg-pure-white text-[#003B57]'
-                        : 'text-white/75 hover:text-pure-white hover:bg-white/10'
+                        ? 'btn-shine-dark bg-pure-white text-[#003B57]'
+                        : 'btn-shine text-white/75 hover:text-pure-white hover:bg-white/10'
                     }`}
                   >
                     {active && (
@@ -186,7 +186,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
               <button
                 type="button"
                 onClick={() => onOpenEvent('gala-2027')}
-                className="group/cta inline-flex items-center gap-md pl-2 pr-lg py-2 rounded-full bg-gradient-to-r from-[#E85335] to-[#FF6B4A] hover:from-[#D64427] hover:to-[#F05A3A] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
+                className="btn-shine group/cta inline-flex items-center gap-md pl-2 pr-lg py-2 rounded-full bg-gradient-to-r from-[#E85335] to-[#FF6B4A] hover:from-[#D64427] hover:to-[#F05A3A] text-pure-white transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
               >
                 <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/20">
                   <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
@@ -252,7 +252,7 @@ export default function EventsSection({ t, lang, onOpenEvent }) {
                     <button
                       type="button"
                       onClick={() => onOpenEvent(ev.id)}
-                      className="inline-flex items-center justify-between w-full px-lg py-sm rounded-full bg-[#FFF2EE] hover:bg-[#FF6B4A] text-[#C83E21] hover:text-pure-white font-label text-label-md transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
+                      className="btn-shine inline-flex items-center justify-between w-full px-lg py-sm rounded-full bg-[#FFF2EE] hover:bg-[#FF6B4A] text-[#C83E21] hover:text-pure-white font-label text-label-md transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B4A]"
                     >
                       <span>{t.cardAction}</span>
                       <span

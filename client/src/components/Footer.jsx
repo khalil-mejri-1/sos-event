@@ -99,7 +99,7 @@ export default function Footer({ t }) {
             />
             <button
               type="submit"
-              className="px-lg py-sm rounded-full bg-sos-cyan hover:bg-sos-cyan-hover text-deep-charcoal font-label text-label-sm transition-colors duration-state-change shrink-0"
+              className="btn-shine px-lg py-sm rounded-full bg-sos-cyan hover:bg-sos-cyan-hover text-deep-charcoal font-label text-label-sm transition-colors duration-state-change shrink-0"
             >
               <span>{t.newsletterBtn}</span>
             </button>
