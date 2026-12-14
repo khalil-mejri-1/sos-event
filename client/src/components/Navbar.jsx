@@ -69,7 +69,7 @@ export default function Navbar({ t, lang, onToggleLang }) {
   }
 
   return (
-    <header className="sticky top-0 z-40 bg-pure-white/80 bg-dot-pattern backdrop-blur-md border-b border-x border-[#E2EEF5] rounded-b-[28px] shadow-[0_10px_30px_rgba(0,45,70,0.06)] overflow-hidden">
+    <header className="sticky top-0 z-40 bg-pure-white/90 backdrop-blur-md border-b border-x border-[#E2EEF5] rounded-b-[28px] shadow-[0_10px_30px_rgba(0,45,70,0.06)] overflow-hidden">
       <div className="max-w-7xl mx-auto px-md sm:px-lg md:px-2xl h-20 flex items-center justify-between gap-sm md:gap-md">
         <a
           href="#home"
