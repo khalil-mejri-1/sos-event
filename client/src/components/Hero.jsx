@@ -33,7 +33,7 @@ export default function Hero({ t }) {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-sm pt-xs max-w-md">
             <a
               href="#events"
-              className="btn-shine group inline-flex items-center justify-center gap-sm w-full h-[44px] px-md rounded-full bg-gradient-to-r from-[#0077D6] to-[#0099FF] hover:from-[#0062B3] hover:to-[#0084E0] text-pure-white whitespace-nowrap transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
+              className="btn-shine-auto group inline-flex items-center justify-center gap-sm w-full h-[44px] px-md rounded-full bg-gradient-to-r from-[#0077D6] to-[#0099FF] hover:from-[#0062B3] hover:to-[#0084E0] text-pure-white whitespace-nowrap transition-all duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0099FF]"
             >
               <span className="relative z-10 font-label text-label-md">{t.heroPrimaryBtn}</span>
               <span className="relative z-10 inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#FF6B4A] text-pure-white shrink-0 transition-transform duration-state-change group-hover:translate-y-0.5">
